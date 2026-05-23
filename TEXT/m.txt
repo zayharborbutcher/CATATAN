@@ -1,0 +1,55 @@
+🔄 Update sistem
+🔧 Dependency & tools
+🔐 SSH + Firewall
+🔒 OpenVPN
+🖥️ LAMP
+🛡️ Hardening LAMP
+🚫 mod_security + evasive
+📂 Disable directory listing
+🔐 Fail2Ban
+🌐 HTTPS
+🛡️ Snort
+🌍 Web app
+
+
+
+apt update
+apt install build-essential libpcap-dev libpcre3-dev libdumbnet-dev bison flex zlib1g-dev liblzma-dev openssl libssl-dev -y 
+apt install gnupg2 software-properties-common curl wget git unzip -y
+
+
+HARDENING
+
+
+apt install openvpn easy-rsa -y
+
+apt instal snort -y
+
+apt install apache2 php php-xmlrpc php-mysql php-gd php-curl php-cli php-mbstring php-xdebug libapache2-mod-php -y
+apt install libapache2-mod-evasive libapache2-mod-security2 modsecurity-crs -y
+apt install fail2ban -y
+apt install auditd -y
+apt install certbot python3-certbot-apache -y
+
+apt install mysql-server mysql-client -y
+
+•	Aktifkan Security Headers
+Aktifkan module:
+sudo a2enmod headers
+Tambahkan:
+Header always set X-Frame-Options "SAMEORIGIN"
+Header always set X-Content-Type-Options "nosniff"
+Header always set X-XSS-Protection "1; mode=block"
+Restart Apache.
+sudo systemctl restart apache2
+
+
+
+
+
+
+
+
+
+
+

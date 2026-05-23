@@ -1,0 +1,7 @@
+hardening shell login > berfungsi untuk menguatkan sistem menggunaka sertifikasi digital, sertitfikat ini berfungsi untuk melengkapi metode login berbasis kata sandi
+hardening document host > untuk memperkuat keamanan informasi pada dokument dan melindungi informasi sensitif yang tersimpan atau di proses dalam perangkat host(seperti komputer, server, atau perangkat lainnya)
+hardening directory listing > mengamankan sistem dengan mengurangi titik2 kerentanan
+
+
+
+

@@ -1,0 +1,6 @@
+🔐 Shell Login (SSH)
+🧠 Host Information
+🔒 Chroot (User Restriction)
+📂 Directory Listing
+🖥️ LAMP Stack
+🌐 Document Root / Web App

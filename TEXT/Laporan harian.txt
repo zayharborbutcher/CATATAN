@@ -1,0 +1,17 @@
+Caesar Cipher(easy) > Done
+Challengen Gaungan Web > Done
+CTF dengan Javascript > Not yet
+CTF dengan Python > Tinggal di hapal teorinya
+CTF Tingkat Lanjut - Cryptography(Python) > Not yet
+CTF Tingkat Lanjut - Web Exploitation(Python) > Not yet
+CTF Tingkat Lanjut > Not yet
+FORENSICS 1 – Hidden Data in Image (Steganography) > Done
+FORENSICS 2 – ZIP Password Protected > Done
+Reverse Engineering Python > Done
+Simulasi CTF Nasional – Reverse Python + Web Exploit (Gabungan) > Not yet
+WEB 1 – IDOR (Insecure Direct Object Reference) > Not yet
+WEB 2 – SSTI (Server Side Template Injection) > Not yet
+XSS > Done
+
+LIST URUTAN TARGET:
+CTF Tingkat Lanjut - Web Exploitation(Python) > Not yet

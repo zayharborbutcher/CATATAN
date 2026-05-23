@@ -1,0 +1,17 @@
+Header adalah informasi tambahan yang dikirim antara client dan server.
+
+
+
+
+Fungsi Headers
+
+Headers dipakai untuk memberi tahu server tentang:
+
+@.siapa client-nya
+@.tipe data yang dikirim
+@.token login/auth
+@.browser yang digunakan
+@.bahasa
+@.cookie
+
+
